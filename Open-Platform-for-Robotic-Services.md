@@ -12,6 +12,7 @@ A) Download OPRoS Framework: OPRoS Brill 1.0.0.0 version
       Select menus Download -> OPRoS New Download -> OPRoS 2.0 Framework
       ( http://121.78.145.111:8090/display/software/OPRoS+2.0+Framework )
       Download opros_Brill_1.0.0.0_20140829.zip and unzip it
+
      b) From SourceForge
      ( http://sourceforge.net/projects/oprosdistributionpackage20/files/?source=navbar )   
       Download opros_Brill_1.0.0.0_20140829.zip and upzip it 
@@ -19,10 +20,12 @@ A) Download OPRoS Framework: OPRoS Brill 1.0.0.0 version
 B) Download Cmake: CMake 3.10 (2.8 and above) http://www.cmake.org/download/
 
      a) For Windows : 32bit: Windows (Win32 Installer)
+
      b) For Linux: Linux x86_64 (For 64bit) Linux i386 (For 32bit)
 
 C) Supporing Compiler:
      a) For Windows: MSVS2010 or MinGW c++ or MinGW g++
+
      b) For Linux: Gnu g++
 
 D) Start CMake-gui 
