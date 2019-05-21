@@ -15,40 +15,50 @@ A) Download OPRoS Framework: OPRoS Brill 1.0.0.0 version
      b) From SourceForge
      ( http://sourceforge.net/projects/oprosdistributionpackage20/files/?source=navbar )   
       Download opros_Brill_1.0.0.0_20140829.zip and upzip it 
+
 B) Download Cmake: CMake 3.10 (2.8 and above) http://www.cmake.org/download/
 
      a) For Windows : 32bit: Windows (Win32 Installer)
      b) For Linux: Linux x86_64 (For 64bit) Linux i386 (For 32bit)
+
 C) Supporing Compiler:
      a) For Windows: MSVS2010 or MinGW c++ or MinGW g++
      b) For Linux: Gnu g++
+
 D) Start CMake-gui 
+
 E) Set that path of the unzipped source code
+
 F) Create a folder for intermediate binaries (example: xxx_bin_xxx ) and set the path
+
 G) Press "Configure" button
+
 H) Set the compiler
       Case1: for Visual Studio 10 2010
                  i)   Select "Use default native compilers" 
                  ii)  Press "Finish" botton                   
       Case2: For MinGW Makefiles
                  i)   Select "Specify native compilers" 
-                 ii)  Press "Next" botton
+                 ii)  Press "Next" button
                  iii) Select "MingGW/bin/mingw32-c++.exe" under the location MinGW installed in C++
-                 iv)  Press "Finish" botton
+                 iv)  Press "Finish" button
                     Tip: adding MinGW/bin under the location MinGW installed
                          in path of system variable
                          In MinGW/bin, copy mingw32-make.exe and save it as make.exe
       Case3: Ubuntu
-I) Press "Generate" botton
+
+I) Press "Generate" button
+
 J) In the binary folder in F), double click the created solution file or execute Makefile
       Case1: Visual Studio
                 i)   double click "ComponentEngine.sln"
-                ii)  build the solution as a release mode or debugg mode
+                ii)  build the solution as a release mode or debugging mode
       Case2: MinGW
                 i)   Start MinGWShell
                 ii)  in folder created in F, type "make" and enter-key
+
 K) Check created files
-      Case1: Viusal Studio
+      Case1: Visual Studio
                 i)   Release folder or Debug folder under the forlder F), 
                      whether ComponentEngine.exe and OPRoSCDL.lib created or not 
                 ii)  As example components, HelloMaker.dll and MessagePrinter.dll
@@ -69,7 +79,7 @@ A) Without IDE
       Case2: MinGW 
                 i)   Copy ComponentEngine.exe file into "test" folder under the source code folder
                      opros_Brill_1.0.0.0_20140829
-                ii)  Copy comonents into "hello" folder in "Packages" folder 
+                ii)  Copy components into "hello" folder in "Packages" folder 
                 iii) Copy libHelloMaker.dll into "HelloMaker" folder
                 iv)  Copy libMessagePrinter.dll into "MessagePrinter" folder 
                      Tip: Check library_name item in Component Profile 
@@ -82,8 +92,10 @@ A) Without IDE
                       - Type "app stop" to stop the application
                       - Type "exit" and press enter-key to close the window
       Case3: Ubuntu
+
 B) With OPRoS_IDE_2.08
-C) The location of source code for components is "sources" folder under "example/hellowrold" in
+
+C) The location of source code for components is "sources" folder under "example/helloworld" in
   opros_Brill_1.0.0.0_20140829
         i)    HelloMaker
         ii)   MessagePrinter
