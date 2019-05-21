@@ -1,10 +1,10 @@
-Welcome to the OPRoS_v1.1_Components wiki!
+# Welcome to the OPRoS_v1.1_Components wiki!
 Open Platform for Robotic Services (OPRoS) is a robot software platform including IDE and simulator. It works in Windows, Linux, and experimentally it was tested in Android, iOS, Embedded Windows, Embedded Linux, QNX, Xenomai.
 OPRoS has LGPL (GNU Lesser General Public License) and Individual Commercial License.
 
 [OPRoS distribution packages ](https://sourceforge.net/projects/oprosdistributionpackage20/files/) have OPRoS Execution Engines and eclipsed based IDE including example components.
 
-1) How to compile OPRoS Brill 1.0.0.0 version for your compiler using CMake
+### 1) How to compile OPRoS Brill 1.0.0.0 version for your compiler using CMake
 
 A) Download OPRoS Framework: OPRoS Brill 1.0.0.0 version
      a) From OPRoS Wiki: www.oprospace.org
@@ -53,7 +53,7 @@ K) Check created files
       Case2: MinGW
                 i)   ComponentEngine.exe and libOPRoSCDL.a
                 ii)  As example components, libHelloMaker.dll and libMessagePrinter.dll
-2) Run example "hello" application
+### 2) Run example "hello" application
 A) Without IDE
       Case1: Visual Studio (As build-post event, the execution files are copied into "test" folder)
                 i)   Doulble click "ComponentEngine.exe" in "test" folder under
